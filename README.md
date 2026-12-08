@@ -64,6 +64,35 @@ Welcome to the Microsoft Entra ID Identity Lifecycle and Access Management Lab! 
 
 *Once you reach the Microsoft 365 admin center search for identity and click on the app under navigation, it will redirect you to entra.microsoft.com* 
 
+<img width="3734" height="1764" alt="image" src="https://github.com/user-attachments/assets/8fa609e5-2c6b-4341-a278-3c1185fdbfd0" />
+
+*Now I am going to create 6 users for my tenant, once you are at entra.microsoft.com head to Users - New Users - Create New Users* 
+
+<img width="2628" height="1725" alt="image" src="https://github.com/user-attachments/assets/a0acd692-47b8-4d8b-a471-ce637e2e4e98" />
+
+*User created*
+
+<img width="1242" height="717" alt="image" src="https://github.com/user-attachments/assets/88441a43-9e8e-4e5d-ae3e-d5c847216262" />
+
+*Ensure user information is set accordingly* 
+
+<img width="3755" height="1542" alt="image" src="https://github.com/user-attachments/assets/ac159f44-4ae7-4cda-91a4-90e7ceb2a0ea" />
+
+*7 users created*
+
+<img width="3262" height="1683" alt="image" src="https://github.com/user-attachments/assets/07d012e4-2575-47f6-b3e4-ae426af17633" />
+
+*Now I am going to create 3 groups (Marketing, Sales & IT Admin)
+
+<img width="2695" height="1431" alt="image" src="https://github.com/user-attachments/assets/8092f5a5-9e20-4e79-8bd8-6f838ca76439" />
+
+*IT Admins group created*
+
+<img width="1672" height="713" alt="image" src="https://github.com/user-attachments/assets/db80caa3-24e2-448d-bf9e-4550818aea7e" />
+
+*3 security groups created*
+
+
 - Implement a joiner process with advanced security
 - Create two Conditional Access policies
 - Configure eligible Global Administrator access
