@@ -92,9 +92,38 @@ Welcome to the Microsoft Entra ID Identity Lifecycle and Access Management Lab! 
 
 *3 security groups created*
 
+<img width="1903" height="903" alt="image" src="https://github.com/user-attachments/assets/ad18b9b5-3327-408c-8359-97c8d6568d30" />
 
-- Implement a joiner process with advanced security
-- Create two Conditional Access policies
+*Assign users to groups acrodingly*
+*Sales (Avery Chen, Cameron Blake, Riley Patel)*
+*Marketing (Casey Morgan, Jordan Reed, Taylor Brooks)*
+*It Admins (John Doe)*
+
+*Implement a joiner process with advanced security*
+
+<img width="1912" height="913" alt="image" src="https://github.com/user-attachments/assets/659f280a-35c4-439f-b764-3c14907bc09a" />
+
+
+Click on ID Governance - Lifecycle Workflows - Create Workflow 
+
+<img width="1916" height="863" alt="image" src="https://github.com/user-attachments/assets/90fce753-c415-4a33-a2d9-b09969f63f9f" />
+
+Select Onboard new hire employee
+
+<img width="1914" height="864" alt="image" src="https://github.com/user-attachments/assets/9422e2bc-acb7-48e4-b388-602370674fea" />
+
+*Fill out name and description with the above info, ensure trigger details are set to time based attribute, equal to, 2, before, employeehireadate. Enabling this will allow new hire to receive email before start date*
+
+
+<img width="662" height="42" alt="image" src="https://github.com/user-attachments/assets/f7002caa-d49a-4906-871e-227947658e3c" />
+
+*Edit "Review Tasks"*
+
+<img width="638" height="506" alt="image" src="https://github.com/user-attachments/assets/f2f44384-99d7-4189-b0b7-5ab89f89de19" />
+
+*Customize Subject and Message Body with correct attributes, to ensure employee name and manager are correctly set.
+
+-Create two Conditional Access policies
 - Configure eligible Global Administrator access
 - Document mover and leaver processes
 
