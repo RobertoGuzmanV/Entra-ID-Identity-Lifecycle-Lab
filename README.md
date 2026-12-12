@@ -123,6 +123,29 @@ Select Onboard new hire employee
 
 *Customize Subject and Message Body with correct attributes, to ensure employee name and manager are correctly set.
 
+<img width="1906" height="953" alt="image" src="https://github.com/user-attachments/assets/3319bdb4-00dc-4042-a183-d1bd3cc4bb63" />
+
+*Ensure all groups are selected and all tasks are enabled*
+
+<img width="1918" height="876" alt="image" src="https://github.com/user-attachments/assets/281147e9-b5d8-4c67-8568-b3f6ba12d9d3" />
+
+*Review settings for Onboarding workflow look correctly and hit create*
+
+<img width="1485" height="680" alt="image" src="https://github.com/user-attachments/assets/cfba94d8-c70b-4e3a-b88b-e4a98ef4feb4" />
+
+*Created new user to test workflow*
+
+<img width="1916" height="918" alt="image" src="https://github.com/user-attachments/assets/f0a2d99b-aca2-413b-9b0d-1942b3b7810f" />
+
+*Under workflows - Pre-Hire Onboarding - run on demand - select user(s) - click on Run workflow*
+
+<img width="1078" height="667" alt="image" src="https://github.com/user-attachments/assets/21b29e26-5ef5-4a5c-ae01-8c721d07d2a5" />
+*Verified workflow is working, received Onboarding email*
+
+
+
+
+
 -Create two Conditional Access policies
 - Configure eligible Global Administrator access
 - Document mover and leaver processes
