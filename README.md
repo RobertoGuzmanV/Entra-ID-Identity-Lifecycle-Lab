@@ -139,14 +139,74 @@ Select Onboard new hire employee
 
 *Under workflows - Pre-Hire Onboarding - run on demand - select user(s) - click on Run workflow*
 
-<img width="1078" height="667" alt="image" src="https://github.com/user-attachments/assets/21b29e26-5ef5-4a5c-ae01-8c721d07d2a5" />
+<img width="1078" height  ="667" alt="image" src="https://github.com/user-attachments/assets/21b29e26-5ef5-4a5c-ae01-8c721d07d2a5" />
 *Verified workflow is working, received Onboarding email*
 
 
+-Create two Conditional Access policies 
+*Create breakglass account*
+**Block legacy authentication:** Prevent sign-ins that use older, less secure authentication protocols.
+- **Require MFA for administrators:** Target the IT Admins group.
+- Both polocies must be set to report only, run test login to ensure login is logged and breakglass account still has access
+
+<img width="1908" height="906" alt="image" src="https://github.com/user-attachments/assets/278bd5c1-4187-4def-ba82-d2dadb29c083" />
+
+*Create BreakGlass account*
+*User role is set to Global Administrator and is excluded from IT admin group, im doing this to prevent policies affecting this account.  
+-  
+<img width="1914" height="893" alt="image" src="https://github.com/user-attachments/assets/31b336df-788f-496d-9ba7-de2c82f6a9dd" />
+
+*Go to Entra ID - Conditional Access - Policies - New Policy 
+
+<img width="1912" height="966" alt="image" src="https://github.com/user-attachments/assets/04c5b800-db8c-4707-acda-1c75d1f13d5c" />
+
+*1. Block legacy authentication
+Name: CA - Block legacy authentication
+Users: Include All users. Exclude your emergency access/break-glass account so you have a recovery path.
+Target resources: All resources
+Conditions → Client apps: Set Configure to Yes; select only Exchange ActiveSync clients and Other clients.
+Grant: Block access
+Enable policy: Report-only, then select Create.*
 
 
+*Now create  Require MFA for IT Admins*
 
--Create two Conditional Access policies
-- Configure eligible Global Administrator access
+<img width="1909" height="911" alt="image" src="https://github.com/user-attachments/assets/c1a58a93-517e-4268-bc94-50760f2947c8" />
+*2. Require MFA for the IT Admins group
+Name: CA - Require MFA - IT Admins
+Users: Include Users and groups, then select IT Admins. Exclude your emergency access/break-glass account if it’s in that group.
+Target resources: All resources
+Grant: Grant access → Require multifactor authentication
+Enable policy: Report-only, then select Create*
+
+<img width="1901" height="893" alt="image" src="https://github.com/user-attachments/assets/95d650e3-d719-4a03-a5ae-f3ecf574e955" />
+
+*Verify loggin is working correctly before enabling polocies* 
+
+<img width="1909" height="920" alt="image" src="https://github.com/user-attachments/assets/5d2a10e0-43c9-45d5-a075-bb68e5c03a14" />
+<img width="1916" height="941" alt="image" src="https://github.com/user-attachments/assets/6c8e53d9-8791-4098-b31b-3297f1caf40b" />
+
+
+*Enable Policies*
+<img width="1914" height="938" alt="image" src="https://github.com/user-attachments/assets/01a64865-9a9c-468d-998c-c2e5a4366c53" />
+<img width="1916" height="916" alt="image" src="https://github.com/user-attachments/assets/7f8e7211-5676-40f0-a683-3bf2b6857dd3" />
+
+*Verify I am still able to login with breakglass account*
+
+
+- Configure eligible Global Administrator access to a temp user with a limited duration*
+
+<img width="1913" height="914" alt="image" src="https://github.com/user-attachments/assets/97b3dd02-7851-4ed5-ac2c-e08225312e08" />
+
+*Creating a temp user* 
+
+<img width="1914" height="905" alt="image" src="https://github.com/user-attachments/assets/9ddd6cd4-f94e-4b0e-abe0-3b70620f31f3" />
+*Global Administrator is assigned as eligible rather than permanently active. The administrator must request activation, provide a business reason, and receive access only for the configured activation period. Just-in-time, time-limited access reduces the window in which a compromised account or mistaken action could use powerful permissions. When activation expires or is deactivated, the active assignment is removed.*
 - Document mover and leaver processes
 
+<img width="1915" height="913" alt="image" src="https://github.com/user-attachments/assets/aa467b92-1a8c-464b-abec-3b0ba80af4cd" />
+*Add assignment - select role: global administrator - select temp user "billy Jean"  
+
+<img width="1909" height="903" alt="image" src="https://github.com/user-attachments/assets/c7a8a4a1-30a3-4a0d-bc78-fd6c34260729" />
+
+*Uncheck permanently eligible, set dates for 12/14/2026 8AM - 12/18/26 6PM, this is the amount of time Billy will be covering as it admin replacement  
