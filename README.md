@@ -272,6 +272,8 @@ Hit create and verify casey is in the sales group now
 Leaver Process
 Now we are going to offboard an employee immediately from the sales group
 
+<img width="3814" height="1656" alt="image" src="https://github.com/user-attachments/assets/96c6175f-0406-45d5-b95e-7d213a30698e" />
+
 
 Navigate to ID Governance → Lifecycle workflows.
 
@@ -291,3 +293,15 @@ Configure Scope
 Property: UserPrincipleName
 Operator: Equal
 Value: Tbrooks@DuckMan.onmicrosoft.com
+
+Review Tasks
+Add tasks 
+Disable User Account
+Remove user from all Teams
+Remove user from all groups
+
+Hit create then select Leaver - Employee Offboarding
+
+
+
+Verify 
