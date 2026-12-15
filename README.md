@@ -99,6 +99,21 @@ Welcome to the Microsoft Entra ID Identity Lifecycle and Access Management Lab! 
 *Marketing (Casey Morgan, Jordan Reed, Taylor Brooks)*
 *It Admins (John Doe)*
 
+<img width="3246" height="1240" alt="image" src="https://github.com/user-attachments/assets/92739d2c-2a91-4f85-8949-b6444690731d" />
+
+*Add two enterprise applications for Marketing & Sales*
+*Navigate to Microsoft Entra admin center.
+Go to Entra ID → Enterprise applications → All applications.
+Select New application.
+Select Create your own application.*
+Adobe: Marketing 
+Salesforce: Sales 
+Select Adobe - Assign Users and groups - Ass user/group - select Marketing
+Select Salesforce - Assign Users and groups - Ass user/group - select Sales/Standart User
+
+
+
+
 *Implement a joiner process with advanced security*
 
 <img width="1912" height="913" alt="image" src="https://github.com/user-attachments/assets/659f280a-35c4-439f-b764-3c14907bc09a" />
@@ -210,3 +225,69 @@ Enable policy: Report-only, then select Create*
 <img width="1909" height="903" alt="image" src="https://github.com/user-attachments/assets/c7a8a4a1-30a3-4a0d-bc78-fd6c34260729" />
 
 *Uncheck permanently eligible, set dates for 12/14/2026 8AM - 12/18/26 6PM, this is the amount of time Billy will be covering as it admin replacement  
+
+
+Document Mover and Leaver Processes
+Scenario: Casey Morgan is transferring from Marketing to Sales.
+
+Currently, Casey belongs to the Marketing security group. After the transfer, Casey should lose access to Marketing-specific applications and receive access to Sales applications.
+
+I'm going to use Microsoft Entra ID Governance → Lifecycle Workflows → Real-time employee job change to automate the Mover process.
+
+<img width="3834" height="1750" alt="image" src="https://github.com/user-attachments/assets/1c8bd127-128b-4216-88c3-a67d9c25e47d" />
+
+Navigate to ID Governance → Lifecycle workflows.
+
+Select Create workflow.
+
+Choose Real-time employee job change (shown as Real-time employee change in Microsoft's documentation).
+
+Configure the workflow name:
+
+Mover - Marketing to Sales
+
+Description:
+
+Automates employee department transfers by updating security group memberships and ensuring appropriate access permissions.
+Select the following workflow tasks 
+Send email to notify manager of user move
+
+Remove user from selected groups (Marketing) 
+
+Add user to groups (Sales)
+
+Select User (Casey Morgan)
+
+
+
+
+
+
+<img width="3124" height="622" alt="image" src="https://github.com/user-attachments/assets/4a7c0644-ad89-465e-b9a3-c557b6c58c3b" />
+
+
+Hit create and verify casey is in the sales group now
+
+
+Leaver Process
+Now we are going to offboard an employee immediately from the sales group
+
+
+Navigate to ID Governance → Lifecycle workflows.
+
+Select Create workflow.
+
+Choose Offboard an employee
+
+For Basics 
+Name: Leaver - Employee Offboarding
+Description: Automates employee offboarding by disabling accounts, revoking sessions, and removing access to organizational resources.
+Trigger Type: Time Based Attribute
+Operator: Equal to
+Event Timing: On
+Event Attribute: employeeLeaveDateTime
+
+Configure Scope
+Property: UserPrincipleName
+Operator: Equal
+Value: Tbrooks@DuckMan.onmicrosoft.com
