@@ -303,5 +303,12 @@ Remove user from all groups
 Hit create then select Leaver - Employee Offboarding
 
 
+<img width="3032" height="1526" alt="image" src="https://github.com/user-attachments/assets/750088a1-6ec0-4d40-b35d-f1e339219074" />
 
 Verify 
+
+select Leaver - Employee Offboarding and run on demand
+Select user Tbrooks@DuckMan.onmicrosoft.com
+Run workflow 
+
+Confirmed account is disabled 
